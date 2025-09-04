@@ -24,7 +24,7 @@ function App() {
           <div className='rp'>Related Posts</div>
         </div>
       </div>
-      <div className='footer'>C-PCIT9 IT-3A</div>
+      <div className='footer'>C-PCIT9 IT3A</div>
     </div>
   )
 }
